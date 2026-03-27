@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(freegames4u|yourgames|yourgamelibrary|freegameslibrary|freegamelibrary|freegamelib)\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://freeshelf.vercel.app",
+      "permanent": true
+    }
+  ]
+}
